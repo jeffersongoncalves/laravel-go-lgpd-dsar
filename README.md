@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD DSAR
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-dsar?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-dsar/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-dsar/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-dsar?style=flat-square)](LICENSE.md)
+
 LGPD data subject requests (art. 18) for [Laravel for Go](https://go.laravel.com): open a request, verify the requester, fulfil access and portability (a JSON export on a disk) or anonymization and deletion (the erasure of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy)) on its own, answer the other rights by hand, track the 15-day deadline (art. 19, II) and list overdue requests (`lgpd:dsar-overdue`).
 
 Go port of [jeffersongoncalves/laravel-lgpd-dsar](https://github.com/jeffersongoncalves/laravel-lgpd-dsar).
